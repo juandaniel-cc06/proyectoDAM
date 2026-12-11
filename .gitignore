@@ -1,0 +1,17 @@
+# Backend de symfony
+backend/vendor/
+backend/var/
+backend/.env.local
+backend/config/jwt/*.pem
+
+# Android y Kotlin
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
