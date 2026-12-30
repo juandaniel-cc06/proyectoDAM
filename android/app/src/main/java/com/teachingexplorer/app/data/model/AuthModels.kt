@@ -37,3 +37,11 @@ data class UsuarioResponse(
     val email: String,
     val rol: String
 )
+
+// Cambios que el administrador hace sobre una cuenta
+data class UsuarioUpdateRequest(
+    val nombre: String,
+    val email: String,
+    val rol: String,
+    val activo: Boolean
+)

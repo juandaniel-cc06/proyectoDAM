@@ -15,7 +15,9 @@ data class Curso(
     val bannerUrl: String? = null,
     val mapaUrl: String? = null,
     // Estado de la inscripción del usuario actual, null cuando no está inscrito
-    val estadoInscripcion: String? = null
+    val estadoInscripcion: String? = null,
+    // Porcentaje completado de los cursos en los que se está inscrito
+    val progreso: Int? = null
 )
 
 // Datos que son modificables para crear o editar un curso
